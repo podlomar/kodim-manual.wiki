@@ -22,5 +22,5 @@ $ find -name '*.md' -exec ./prevod.sh {} \;
 
 Nahrazení tagu `term` novou syntaxí
 ```
-find -name '*.md' -exec sed -i 's/<term \(.*\)>/:term{\1}/' {} \+
+find -name '*.md' -exec sed -i 's/<term \(.*\)>/:term{\1}/g' {} \+
 ```
