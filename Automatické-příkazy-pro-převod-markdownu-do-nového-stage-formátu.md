@@ -24,3 +24,9 @@ Nahrazení tagu `term` novou syntaxí
 ```
 find -name '*.md' -exec sed -i 's/<term \(.*\)>/:term{\1}/g' {} \+
 ```
+
+Nahrazení tagu `<var>` za backtick `` ` ``
+```
+find -name '*.md' -exec sed -i 's/<var>/`/g' {} \+
+find -name '*.md' -exec sed -i 's/<\/var>/`/g' {} \+
+```
