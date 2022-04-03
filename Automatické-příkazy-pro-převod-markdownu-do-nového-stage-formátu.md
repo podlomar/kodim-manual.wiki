@@ -1,4 +1,4 @@
-# Neuspořádaný seznam kroků
+# Uspořádaný nepřehledný seznam kroků
 
 ```
 sed -i 's/^!/::fig/' $soubor #Obrázky
